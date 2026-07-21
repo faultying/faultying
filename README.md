@@ -1,4 +1,6 @@
-## Hi there 👋
+## 月有盈亏，我的仁慈 亦然。
+![LeetCode Stats](https://leetcard.jacoblin.cool/faultying?theme=dark&font=Comfortaa&ext=heatmap)
+
 
 <!--
 **faultying/faultying** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
